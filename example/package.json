@@ -9,7 +9,7 @@
   "devDependencies": {
     "@types/node": "^20.6.3",
     "react": "^18.2.0",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.1",
     "ts-node": "^10.9.1",
     "typescript": "^5.2.2"
   }
